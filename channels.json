@@ -1,0 +1,13 @@
+{
+  "note": "Vladistation channel config. channel_id starts with UC — find it via https://commentpicker.com/youtube-channel-id.html (paste the channel URL). Kid taps a thumbnail, answers 3 questions, video unlocks.",
+  "channels": [
+    {
+      "name": "AI Medical Scribers (TEMP — Jasmel said swap later)",
+      "channelId": "UC-8BHw5BhrThL6eg10YVLQg"
+    },
+    {
+      "name": "Cocomelon (backup mientras tanto)",
+      "channelId": "UCbCmjCuTUZos6Inko4u57UQ"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Vladistation 🔓</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:,">
+<script type="module">
+  // MediaPipe tasks-vision, self-hosted — expose as globals for pose.js/hands.js
+  window.MP_PROMISE = import("./vendor/tasks-vision/vision_bundle.mjs").then(m => {
+    window.FilesetResolver = m.FilesetResolver;
+    window.PoseLandmarker = m.PoseLandmarker;
+    window.HandLandmarker = m.HandLandmarker;
+  });
+</script>
+</head>
+<body>
+<div id="app">
+
+  <!-- SCREEN: pick video -->
+  <section id="screen-pick" class="screen active">
+    <h1 id="t-pick-title">🎬 Elige tu video</h1>
+    <p id="t-pick-sub">Pega el link de YouTube que quieres ver</p>
+    <div class="controls">
+      <label id="age-label">Edad</label>
+      <select id="age-select">
+        <option value="3-5" selected>3-5</option>
+        <option value="6-8">6-8</option>
+        <option value="9-12">9-12</option>
+      </select>
+      <select id="lang-select">
+        <option value="es">🇪🇸</option>
+        <option value="en">🇺🇸</option>
+        <option value="ru">🇷🇺</option>
+      </select>
+      <button id="btn-fs" class="chip">⛶ Pantalla completa</button>
+    </div>
+    <input id="video-url" type="text" placeholder="https://youtube.com/watch?v=..." inputmode="url">
+    <p class="note" id="t-or">— o busca y desliza 👇 —</p>
+    <div class="controls"><input id="search-q" type="text" placeholder="🔍 Buscar video…"><button id="btn-search" class="chip">🔍</button></div>
+    <div id="channel-grid"></div>
+    <p class="note" id="t-scroll">👆 Desliza para ver más · toca uno para elegirlo</p>
+    <p id="load-status" class="load-status hidden">⏳</p>
+    <div id="video-preview" class="hidden">
+      <img id="thumb" alt="miniatura">
+      <p id="video-title"></p>
+    </div>
+    <button id="btn-start" class="big">▶️ ¡Jugar!</button>
+    <p class="note" id="t-pick-note">Necesitas cámara y micrófono 🎥🎤</p>
+  </section>
+
+  <!-- SCREEN: quiz -->
+  <section id="screen-quiz" class="screen">
+    <div class="hud">
+      <span id="hud-round"></span>
+      <span id="hud-progress"></span>
+      <span id="hud-score"></span>
+    </div>
+    <div class="video-row">
+      <video id="cam" playsinline muted></video>
+      <canvas id="overlay"></canvas>
+    </div>
+    <div id="question-box">
+      <h2 id="q-prompt"></h2>
+      <div id="q-visual" class="hidden"></div>
+      <p id="q-hint" class="hint"></p>
+      <p id="q-heard" class="heard-line"></p>
+    </div>
+    <div id="feedback" class="hidden"></div>
+  </section>
+
+  <!-- SCREEN: reward -->
+  <section id="screen-reward" class="screen">
+    <h1 id="t-reward">🎉 ¡Lo lograste!</h1>
+    <div id="player-wrap"><div id="yt-player"></div></div>
+    <div class="hud"><span id="timer"></span></div>
+    <button id="btn-stop" class="big danger">⏹ Terminar</button>
+  </section>
+
+</div>
+<script src="js/youtube.js"></script>
+<script src="js/pose.js"></script>
+<script src="js/hands.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

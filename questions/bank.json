@@ -1,0 +1,54 @@
+{
+  "languages": ["es", "en", "ru"],
+  "tiers": {
+    "3-5": [
+      { "id": "p1", "tier": "3-5", "category": "planets", "type": "spoken", "prompt": { "es": "¿Cómo se llama nuestro planeta?", "en": "What is the name of our planet?", "ru": "Как называется наша планета?" }, "accept": ["tierra", "earth", "земля"] },
+      { "id": "p2", "tier": "3-5", "category": "planets", "type": "spoken", "prompt": { "es": "¿Qué planeta tiene anillos bonitos?", "en": "Which planet has pretty rings?", "ru": "У какой планеты красивые кольца?" }, "accept": ["saturno", "saturn", "сатурн"] },
+      { "id": "p3", "tier": "3-5", "category": "planets", "type": "spoken", "prompt": { "es": "¿Qué planeta es rojo?", "en": "Which planet is red?", "ru": "Какая планета красная?" }, "accept": ["marte", "mars", "марс"] },
+      { "id": "p4", "tier": "3-5", "category": "planets", "type": "spoken", "prompt": { "es": "¿Qué nos da el sol: luz o agua?", "en": "What does the sun give us: light or water?", "ru": "Что нам даёт солнце: свет или воду?" }, "accept": ["luz", "light", "свет"] },
+      { "id": "p5", "tier": "3-5", "category": "planets", "type": "spoken", "prompt": { "es": "¿Cuántos planetas hay en el sistema solar?", "en": "How many planets are in the solar system?", "ru": "Сколько планет в солнечной системе?" }, "accept": ["8", "ocho", "eight", "восемь"] },
+      { "id": "p6", "tier": "3-5", "category": "planets", "type": "spoken", "prompt": { "es": "¿Qué planeta es el más grande?", "en": "Which planet is the biggest?", "ru": "Какая планета самая большая?" }, "accept": ["júpiter", "jupiter", "юпитер"] },
+      { "id": "p7", "tier": "3-5", "category": "planets", "type": "spoken", "prompt": { "es": "¿Dónde vivimos: en la Tierra o en Marte?", "en": "Where do we live: Earth or Mars?", "ru": "Где мы живём: на Земле или на Марсе?" }, "accept": ["tierra", "earth", "земле", "земля"] },
+      { "id": "p8", "tier": "3-5", "category": "planets", "type": "spoken", "prompt": { "es": "¿La Luna es un planeta? Di sí o no", "en": "Is the Moon a planet? Say yes or no", "ru": "Луна — это планета? Скажи да или нет" }, "accept": ["no", "нет"] },
+      { "id": "n1", "tier": "3-5", "category": "numbers", "type": "spoken", "prompt": { "es": "¿Cuánto es 2 + 3?", "en": "What is 2 + 3?", "ru": "Сколько будет 2 + 3?" }, "accept": ["5", "cinco", "five", "пять"] },
+      { "id": "n2", "tier": "3-5", "category": "numbers", "type": "spoken", "prompt": { "es": "¿Cuánto es 1 + 1?", "en": "What is 1 + 1?", "ru": "Сколько будет 1 + 1?" }, "accept": ["2", "dos", "two", "два"] },
+      { "id": "n3", "tier": "3-5", "category": "numbers", "type": "spoken", "prompt": { "es": "¿Qué número viene después del 5?", "en": "What number comes after 5?", "ru": "Какое число идёт после 5?" }, "accept": ["6", "seis", "six", "шесть"] },
+      { "id": "n4", "tier": "3-5", "category": "numbers", "type": "spoken", "prompt": { "es": "¿Cuántos dedos tienes en las dos manos?", "en": "How many fingers on both hands?", "ru": "Сколько пальцев на двух руках?" }, "accept": ["10", "diez", "ten", "десять"] },
+      { "id": "n5", "tier": "3-5", "category": "numbers", "type": "spoken", "prompt": { "es": "Cuenta: uno, dos… ¿qué sigue?", "en": "Count: one, two… what comes next?", "ru": "Считай: раз, два… что дальше?" }, "accept": ["3", "tres", "three", "три"] },
+      { "id": "n6", "tier": "3-5", "category": "numbers", "type": "spoken", "prompt": { "es": "¿Cuánto es 4 + 1?", "en": "What is 4 + 1?", "ru": "Сколько будет 4 + 1?" }, "accept": ["5", "cinco", "five", "пять"] },
+      { "id": "s1", "tier": "3-5", "category": "asl", "type": "sign", "letter": "A", "prompt": { "es": "Haz la seña de la letra A", "en": "Make the sign for letter A", "ru": "Покажи букву A" } },
+      { "id": "s2", "tier": "3-5", "category": "asl", "type": "sign", "letter": "B", "prompt": { "es": "Haz la seña de la letra B", "en": "Make the sign for letter B", "ru": "Покажи букву B" } },
+      { "id": "s3", "tier": "3-5", "category": "asl", "type": "sign", "letter": "L", "prompt": { "es": "Haz la seña de la letra L", "en": "Make the sign for letter L", "ru": "Покажи букву L" } },
+      { "id": "s4", "tier": "3-5", "category": "asl", "type": "sign", "letter": "V", "prompt": { "es": "Haz la seña de la letra V", "en": "Make the sign for letter V", "ru": "Покажи букву V" } },
+      { "id": "e1", "tier": "3-5", "category": "body", "type": "exercise", "kind": "jumping_jack", "target": 5, "prompt": { "es": "¡Haz 5 saltos de tijera!", "en": "Do 5 jumping jacks!", "ru": "Сделай 5 прыжков!" } },
+      { "id": "e2", "tier": "3-5", "category": "body", "type": "exercise", "kind": "squat", "target": 5, "prompt": { "es": "¡Haz 5 sentadillas!", "en": "Do 5 squats!", "ru": "Сделай 5 приседаний!" } },
+      { "id": "e3", "tier": "3-5", "category": "body", "type": "exercise", "kind": "pushup", "target": 3, "prompt": { "es": "¡Haz 3 lagartijas! (de lado a la cámara)", "en": "Do 3 pushups! (side view to camera)", "ru": "Сделай 3 отжимания! (боком к камере)" } },
+      { "id": "e4", "tier": "3-5", "category": "body", "type": "exercise", "kind": "punch", "target": 10, "prompt": { "es": "¡Da 10 puñetazos al aire! 🥊", "en": "Throw 10 punches in the air! 🥊", "ru": "Сделай 10 ударов в воздух! 🥊" } },
+      { "id": "e5", "tier": "3-5", "category": "body", "type": "exercise", "kind": "arms_up", "target": 3, "prompt": { "es": "¡Levanta los brazos 3 veces!", "en": "Put your arms up 3 times!", "ru": "Подними руки 3 раза!" } }
+    ],
+    "6-8": [
+      { "id": "b1", "tier": "6-8", "category": "numbers", "type": "spoken", "prompt": { "es": "¿Cuánto es 7 + 6?", "en": "What is 7 + 6?", "ru": "Сколько будет 7 + 6?" }, "accept": ["13", "trece", "thirteen", "тринадцать"] },
+      { "id": "b2", "tier": "6-8", "category": "words", "type": "spoken", "prompt": { "es": "¿Capital de Francia?", "en": "Capital of France?", "ru": "Столица Франции?" }, "accept": ["parís", "paris", "париж"] },
+      { "id": "b3", "tier": "6-8", "category": "shapes", "type": "spoken", "prompt": { "es": "¿Cuántos lados tiene un triángulo?", "en": "How many sides does a triangle have?", "ru": "Сколько сторон у треугольника?" }, "accept": ["tres", "three", "три", "3"] },
+      { "id": "b4", "tier": "6-8", "category": "planets", "type": "spoken", "prompt": { "es": "¿Qué planeta es conocido como el planeta rojo?", "en": "Which planet is known as the red planet?", "ru": "Какая планета называется красной?" }, "accept": ["marte", "mars", "марс"] },
+      { "id": "b5", "tier": "6-8", "category": "planets", "type": "spoken", "prompt": { "es": "¿En qué planeta vivimos?", "en": "What planet do we live on?", "ru": "На какой планете мы живём?" }, "accept": ["tierra", "earth", "земля"] },
+      { "id": "b6", "tier": "6-8", "category": "body", "type": "exercise", "kind": "squat", "target": 5, "prompt": { "es": "¡Haz 5 sentadillas!", "en": "Do 5 squats!", "ru": "Сделай 5 приседаний!" } },
+      { "id": "b7", "tier": "6-8", "category": "body", "type": "exercise", "kind": "touch_nose", "target": 4, "prompt": { "es": "¡Tócate la nariz 4 veces!", "en": "Touch your nose 4 times!", "ru": "Потрогай нос 4 раза!" } },
+      { "id": "b8", "tier": "6-8", "category": "words", "type": "sign", "letter": "L", "prompt": { "es": "Haz la seña de la letra L", "en": "Make the sign for letter L", "ru": "Покажи букву L (ASL)" } },
+      { "id": "b9", "tier": "6-8", "category": "words", "type": "sign", "letter": "V", "prompt": { "es": "Haz la seña de la letra V", "en": "Make the sign for letter V", "ru": "Покажи букву V (ASL)" } },
+      { "id": "b10", "tier": "6-8", "category": "body", "type": "spoken", "prompt": { "es": "¿Con qué parte del cuerpo oyes?", "en": "What body part do you hear with?", "ru": "Какой частью тела ты слышишь?" }, "accept": ["oídos", "orejas", "ears", "уши"] }
+    ],
+    "9-12": [
+      { "id": "c1", "tier": "9-12", "category": "numbers", "type": "spoken", "prompt": { "es": "¿Cuánto es 12 × 8?", "en": "What is 12 × 8?", "ru": "Сколько будет 12 × 8?" }, "accept": ["96", "noventa y seis", "ninety six", "девяносто шесть"] },
+      { "id": "c2", "tier": "9-12", "category": "words", "type": "spoken", "prompt": { "es": "¿Quién escribió Romeo y Julieta?", "en": "Who wrote Romeo and Juliet?", "ru": "Кто написал Ромео и Джульетту?" }, "accept": ["shakespeare", "шекспир"] },
+      { "id": "c3", "tier": "9-12", "category": "planets", "type": "spoken", "prompt": { "es": "¿Cuál es el planeta más grande del sistema solar?", "en": "What is the largest planet in our solar system?", "ru": "Какая планета самая большая в солнечной системе?" }, "accept": ["júpiter", "jupiter", "юпитер"] },
+      { "id": "c4", "tier": "9-12", "category": "planets", "type": "spoken", "prompt": { "es": "¿En qué año llegó el hombre a la Luna?", "en": "What year did humans land on the Moon?", "ru": "В каком году человек ступил на Луну?" }, "accept": ["1969"] },
+      { "id": "c5", "tier": "9-12", "category": "body", "type": "exercise", "kind": "jumping_jack", "target": 10, "prompt": { "es": "¡Haz 10 saltos de tijera!", "en": "Do 10 jumping jacks!", "ru": "Сделай 10 прыжков!" } },
+      { "id": "c6", "tier": "9-12", "category": "words", "type": "sign", "letter": "W", "prompt": { "es": "Haz la seña de la letra W", "en": "Make the sign for letter W", "ru": "Покажи букву W (ASL)" } },
+      { "id": "c7", "tier": "9-12", "category": "words", "type": "sign", "letter": "U", "prompt": { "es": "Haz la seña de la letra U", "en": "Make the sign for letter U", "ru": "Покажи букву U (ASL)" } },
+      { "id": "c8", "tier": "9-12", "category": "numbers", "type": "spoken", "prompt": { "es": "¿Cuánto es 144 dividido entre 12?", "en": "What is 144 divided by 12?", "ru": "Сколько будет 144 разделить на 12?" }, "accept": ["12", "doce", "twelve", "двенадцать"] },
+      { "id": "c9", "tier": "9-12", "category": "words", "type": "spoken", "prompt": { "es": "¿Cuál es el océano más grande?", "en": "What is the largest ocean?", "ru": "Какой океан самый большой?" }, "accept": ["pacífico", "pacific", "pacifique", "тихий"] },
+      { "id": "c10", "tier": "9-12", "category": "body", "type": "spoken", "prompt": { "es": "¿Cuántos huesos tiene el cuerpo humano adulto, aproximadamente?", "en": "About how many bones does an adult human body have?", "ru": "Сколько примерно костей во взрослом теле человека?" }, "accept": ["206", "doscientos seis", "two hundred six", "206"] }
+    ]
+  }
+}
